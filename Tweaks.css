@@ -28,7 +28,8 @@ section[class*="panels"] > div[class*="panel"][class*="activityPanel"],
 /* Occasional popups about new features that appear top left because the shop button was hidden*/
 div[class*="clickTrapContainer"] > div[id*="popout"][style*="top: 0px"],
 /* "Try nitro" occasional popups */
-div[id*="popout"]:has(div[class*="nitro-pink"])
+div[id*="popout"]:has(div[class*="nitro-pink"]),
+div[class*="subtitleContainer"] > div[class*="wrapper"]:has(div[class*="questRewardTile"])
  {
 	display: none !important;
 }
